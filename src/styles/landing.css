@@ -1,0 +1,195 @@
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.landing-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+}
+
+.landing-header {
+  padding: 2rem 0 1rem 0;
+  background: #fff;
+  box-shadow: 0 2px 8px #0001;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.landing-content {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem 2vw 1rem 2vw;
+}
+
+.loading-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.landing-footer {
+  padding: 1rem 0;
+  background: #fff;
+  box-shadow: 0 -2px 8px #0001;
+  display: flex;
+  justify-content: center;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.search-bar {
+  width: 100%;
+  max-width: 400px;
+}
+
+.search-bar input[type="search"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 2rem;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.search-bar input[type="search"]:focus {
+  border-color: #6366f1;
+  outline: none;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 8px #0001;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.product-card:hover {
+  box-shadow: 0 6px 24px #6366f133;
+  transform: translateY(-4px) scale(1.02);
+}
+
+.product-thumb {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+  background: #f1f5f9;
+}
+
+.product-info h2 {
+  font-size: 1.1rem;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.product-info .brand,
+.product-info .category {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+.product-info .price {
+  font-size: 1.2rem;
+  color: #2563eb;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.product-info .rating {
+  color: #f59e42;
+}
+
+.product-info .stock {
+  color: #059669;
+}
+
+.product-info .shipping {
+  font-size: 0.95rem;
+  color: #6366f1;
+}
+
+/* Add to your CSS file */
+.product-card-status {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #fff;
+  border-radius: 0.5rem;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  box-shadow: 0 2px 8px #0002;
+  z-index: 2;
+}
+.product-card-status.loading {
+  color: #6366f1;
+}
+.product-card-status.success {
+  color: #059669;
+}
+.product-card-status.error {
+  color: #dc2626;
+}
+
+.pagination {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.pagination button {
+  background: #e0e7ff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  color: #3730a3;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.pagination button.active,
+.pagination button:hover {
+  background: #6366f1;
+  color: #fff;
+}
+
+.visually-hidden {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}

@@ -1,0 +1,45 @@
+.product-list-item button,
+.product-list-item .add-to-cart-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 0.4rem;
+  border: 1px solid #cbd5e1;
+  background: #f1f5f9;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s;
+  padding: 0;
+}
+
+.product-list-item button:disabled,
+.product-list-item .add-to-cart-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.product-list-item .add-to-cart-btn {
+  min-width: 100px;
+  height: 32px;
+  margin-left: auto;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.product-list-item .add-to-cart-btn:disabled {
+  background: #a5b4fc;
+}
+
+.product-list-item input[type="number"] {
+  width: 40px;
+  height: 28px;
+  text-align: center;
+  border-radius: 0.4rem;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  margin: 0 0.25rem;
+}

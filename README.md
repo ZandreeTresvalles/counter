@@ -3,6 +3,8 @@
 A complete stack e-commerce frontend built with **React**, **TypeScript**, **Vite**, and **React Query** with it's backend built using **Spring-Boot-Web** and **Spring-Webflux**.  
 This app features product search, paginated product listing, a real-time cart with dropdown, and a checkout .
 
+> **Deployed demo:** runs frontend-only against [dummyjson.com](https://dummyjson.com) with a local (localStorage) cart; `cartservice/` documents the original full-stack design and is not needed.
+
 ---
 
 ## 🛍️ Features
